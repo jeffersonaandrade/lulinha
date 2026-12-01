@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs><radialGradient id="g"><stop stop-color="#6e7132"/><stop offset="1" stop-color="#10100f"/></radialGradient></defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="847" cy="312" r="215" fill="#d99a4b" opacity=".82"/>
+  <circle cx="847" cy="312" r="160" fill="none" stroke="#c9fa43" stroke-width="2" opacity=".8"/>
+  <circle cx="847" cy="312" r="118" fill="#191b15"/>
+  <circle cx="847" cy="312" r="51" fill="#c9fa43"/>
+  <text x="847" y="332" text-anchor="middle" font-family="Arial,sans-serif" font-size="55" font-weight="700" fill="#10100f">L</text>
+  <text x="85" y="272" font-family="Arial,sans-serif" font-size="92" font-weight="700" letter-spacing="-5" fill="#f4f3eb">LULINHA</text>
+  <text x="90" y="348" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="5" fill="#c9fa43">PAGODE QUE APROXIMA</text>
+  <text x="90" y="530" font-family="Arial,sans-serif" font-size="19" letter-spacing="4" fill="#c0c2b8">CANTOR DE PAGODE · BRASIL</text>
+</svg>
