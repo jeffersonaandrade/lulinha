@@ -55,7 +55,7 @@ export const ADMIN_SESSION_KEY = "lulinha-site-demo-admin";
 
 export const initialDemoContent: DemoContent = {
   tagline: "Pagode de Recife para o Brasil.",
-  bio: "Cantor de pagode pernambucano, Lulinha fez parte da banda recifense Só na Marosidade. Esta página apresenta sua trajetória, um registro musical marcante, agenda e contato para shows.",
+  bio: "Cantor de pagode pernambucano, Lulinha fez parte da banda recifense Só na Marosidade. Esta página apresenta sua trajetória, um registro musical marcante e contato para shows.",
   whatsapp: "5581992885743",
   platformLinks: {
     instagram: "https://www.instagram.com/lulinhacantor/",

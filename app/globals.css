@@ -474,6 +474,8 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 760px) {
   .bio-section { background: #fff; }
   .bio-background > span { background: linear-gradient(180deg,#ffffff00 48%,#fff 100%); }
+  .fans-content h2 { max-width: 100%; font-size: clamp(38px, 10vw, 58px); }
+  .fans-content h2 > span { display: block; }
   .watch-feature { min-height: 500px; background: #fff; }
   .watch-feature > img.watch-subject { inset: 0 0 0 auto; width: 100%; object-fit: contain; object-position: right center; }
   .watch-overlay { background: linear-gradient(90deg,#fff 0%,#ffffffed 30%,#ffffffa6 55%,#ffffff10 100%); }

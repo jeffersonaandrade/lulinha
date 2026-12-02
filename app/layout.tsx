@@ -4,10 +4,10 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Lulinha | Pagode de Recife para o Brasil",
-  description: "Conheça a história de Lulinha, cantor de pagode pernambucano e ex-integrante da Só na Marosidade. Música, agenda e contratação de shows.",
+  description: "Conheça a história de Lulinha, cantor de pagode pernambucano e ex-integrante da Só na Marosidade. Música e contratação de shows.",
   openGraph: {
     title: "Lulinha | Pagode de Recife para o Brasil",
-    description: "Ouça um sucesso da época da Só na Marosidade, acompanhe a agenda e fale com a produção para contratar Lulinha.",
+    description: "Ouça um sucesso da época da Só na Marosidade, fale com a produção para contratar Lulinha.",
     type: "website",
   },
   icons: { icon: "/assets/favicon.svg" },
